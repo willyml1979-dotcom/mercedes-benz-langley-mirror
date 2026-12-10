@@ -1,7 +1,7 @@
 {
   "dealership": "Mercedes Benz Langley",
-  "generated_at": "2026-12-10T07:02:01",
-  "vehicle_count": 2787,
+  "generated_at": "2026-12-10T08:04:40",
+  "vehicle_count": 2852,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6115,6 +6115,12 @@
       "condition": "new"
     },
     {
+      "name": "AMG GT 63 4MATIC+ Coupe2027 Mercedes-Benz",
+      "vin": "W1KRJ7JB3VF013574",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/404aa41bd06b.html",
+      "condition": "new"
+    },
+    {
       "name": "C-Class C 300 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KAF4HB7SR274350",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a303ad3930c3.html",
@@ -6158,12 +6164,6 @@
     },
     {
       "name": "C-Class C 300 4MATIC Sedan2025 Mercedes-Benz",
-      "vin": "W1KAF4HB8SR289729",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/534caf59f41b.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class C 300 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KAF4HB4SR272880",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/09db7602cbde.html",
       "condition": "new"
@@ -6172,12 +6172,6 @@
       "name": "C-Class C 300 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KAF4HB2SR270691",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/be2a3e12a9a1.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB9TR307057",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/befa260e9d53.html",
       "condition": "new"
     },
     {
@@ -6280,12 +6274,6 @@
       "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF4HB6TR338752",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e6451657f0a0.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB9TR342357",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c07df23995eb.html",
       "condition": "new"
     },
     {
@@ -6445,18 +6433,6 @@
       "condition": "new"
     },
     {
-      "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF8HB5TR358806",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/357b8e28fc18.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF8HB4TR351653",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3885419886a1.html",
-      "condition": "new"
-    },
-    {
       "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF4HB0TR352470",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d6e181db4416.html",
@@ -6484,18 +6460,6 @@
       "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF4HB4TR354285",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2e04d6546f43.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF8HB5TR354769",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6dae2c8cb35e.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB6TR357365",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/247ba4a06f1a.html",
       "condition": "new"
     },
     {
@@ -6532,12 +6496,6 @@
       "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF8HB8TR351655",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/74d99ac4e57d.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB5TR354117",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/78e07fca67f2.html",
       "condition": "new"
     },
     {
@@ -6596,12 +6554,6 @@
     },
     {
       "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB3TR326512",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ad1c603647cf.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF4HB5TR306293",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0718f7052174.html",
       "condition": "new"
@@ -6610,12 +6562,6 @@
       "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF8HB7TR360847",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1460749b36a7.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB0TR359774",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5e1148ddfa2a.html",
       "condition": "new"
     },
     {
@@ -6628,12 +6574,6 @@
       "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF4HB8TR358081",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5ac72d9f0855.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB8TR357321",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dc8d8135c8d0.html",
       "condition": "new"
     },
     {
@@ -6656,12 +6596,6 @@
     },
     {
       "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF8HB6TR360175",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7bee06dc2529.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF8HB4TR360157",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bb30faedbc3d.html",
       "condition": "new"
@@ -6676,6 +6610,12 @@
       "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF8HB1TR358818",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7c34f529004c.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KAF4HB2TR358755",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/479724618721.html",
       "condition": "new"
     },
     {
@@ -6697,6 +6637,18 @@
       "condition": "new"
     },
     {
+      "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KAF8HB8TR386650",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e697828039ae.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class AMG 43 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KAF8HB7TR360167",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/32e479c0f88a.html",
+      "condition": "new"
+    },
+    {
       "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
       "vin": "W1KAF4HB1VR369698",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b37a05ef4c53.html",
@@ -6712,6 +6664,12 @@
       "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
       "vin": "W1KAF4HB9VR369884",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3fd9cc058367.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB4VR374121",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/85773bc5b3e3.html",
       "condition": "new"
     },
     {
@@ -6800,6 +6758,12 @@
     },
     {
       "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB5VR369901",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a36509c1ccc0.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
       "vin": "W1KAF4HB1VR366672",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e9753e4bf1b0.html",
       "condition": "new"
@@ -6818,8 +6782,8 @@
     },
     {
       "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
-      "vin": "W1KAF4HBXVR369831",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e9c61af2e8ce.html",
+      "vin": "W1KAF4HB6VR374119",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/661f444fed94.html",
       "condition": "new"
     },
     {
@@ -6838,6 +6802,18 @@
       "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
       "vin": "W1KAF4HB9VR369688",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9360acfacc65.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB4VR374099",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4af82524bc95.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB7VR374100",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/282888bb463f.html",
       "condition": "new"
     },
     {
@@ -6868,6 +6844,48 @@
       "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
       "vin": "W1KAF4HB8VR374347",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dce974912ab5.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB2VR369886",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c79d3424adaf.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB7VR369902",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/03436ccfb1c2.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB6VR374122",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/92808aaa3bf9.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB0VR366954",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/462a3aa3ea2c.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB2VR374120",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3501d0fb6a8e.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB8VR366717",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4484f7c73fcf.html",
+      "condition": "new"
+    },
+    {
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB1VR366963",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b15149182f74.html",
       "condition": "new"
     },
     {
@@ -6934,18 +6952,6 @@
     },
     {
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
-      "vin": "W1KFJ4EB1VJ076293",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cb454a71daaf.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
-      "vin": "W1KFJ4EB6VJ076516",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b2ee31f4f3b8.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
       "vin": "W1KFJ4EB8VJ079918",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cb0c7942ce5a.html",
       "condition": "new"
@@ -6957,9 +6963,27 @@
       "condition": "new"
     },
     {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB4VJ068253",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e56bae7c101a.html",
+      "condition": "new"
+    },
+    {
       "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
       "vin": "W1KFJ1DB1VJ078240",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a2c624da0410.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DBXVJ077295",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5a1462fb70a1.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB6VJ066357",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/efa525b76f14.html",
       "condition": "new"
     },
     {
@@ -6976,14 +7000,8 @@
     },
     {
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
-      "vin": "W1KFJ4EB2VJ083463",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d9577e41f546.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
-      "vin": "W1KFJ1DB7VJ089193",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d2c0924a8062.html",
+      "vin": "W1KFJ4EB5VJ076460",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/787be753c145.html",
       "condition": "new"
     },
     {
@@ -7005,15 +7023,15 @@
       "condition": "new"
     },
     {
-      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
-      "vin": "W1KFJ4EB1VJ069277",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d3ce68a69537.html",
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DB9VJ082102",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ace0add32a43.html",
       "condition": "new"
     },
     {
-      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
-      "vin": "W1KFJ1DB0VJ084885",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a4355cc3f3d3.html",
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB1VJ069277",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d3ce68a69537.html",
       "condition": "new"
     },
     {
@@ -7032,6 +7050,102 @@
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
       "vin": "W1KFJ4EB1VJ083793",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/192c8f1bd4ec.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB4VJ075767",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d2d8766ddd37.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB8VJ068434",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3c164b8c4869.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DBXVJ081105",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/be300745f45c.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB9VJ089809",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1dd5f3081bf5.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB9VJ088949",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b7ae5cbde9b9.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB2VJ075539",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4201d7192fef.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB1VJ088587",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f64e40cf71c3.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB3VJ088736",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f6250b5b7ee6.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DB9VJ088871",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/67ec90c92a51.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB3VJ089594",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1ad6e0fb0a00.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DB3VJ090115",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/975d106969de.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB8VJ089672",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dcb1af9b4ec6.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB8VJ072581",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f44b126ab6e2.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DBXVJ091682",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8d1bf3be864c.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB5VJ089967",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1283e362eccc.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DBXVJ095277",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/deb362dbb6b7.html",
       "condition": "new"
     },
     {
@@ -7156,12 +7270,6 @@
     },
     {
       "name": "CLA 250 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1K5J4HB9TN603607",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bee998cc199f.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLA 250 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1K5J4HB5TN607427",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/776289270b58.html",
       "condition": "new"
@@ -7170,12 +7278,6 @@
       "name": "CLA 250 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1K5J4HB2TN607465",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a118e8b1618b.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLA 250 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1K5J4HB5TN596591",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/544169c243cc.html",
       "condition": "new"
     },
     {
@@ -7377,6 +7479,42 @@
       "condition": "new"
     },
     {
+      "name": "CLA AMG 35 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "W1K5J5BB9TN596396",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b52e22a6c71d.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GBXVJ054415",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/107affefe3c3.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GBXVJ052292",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a3bea69caa25.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GB7VJ051844",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/612ca81555f5.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GB3VJ051470",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4f8ffe9a2090.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GB9VJ051750",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/36dd1ffa09dd.html",
+      "condition": "new"
+    },
+    {
       "name": "CLE 300 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1KMJ4HB3TF095544",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/05713aedd78a.html",
@@ -7410,12 +7548,6 @@
       "name": "CLE Cabriolet 450 4M2026 Mercedes-Benz",
       "vin": "W1KMK6BBXTF126015",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7893450916be.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLE 300 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1KMJ4HB9TF116946",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b43f53891054.html",
       "condition": "new"
     },
     {
@@ -7474,12 +7606,6 @@
     },
     {
       "name": "CLE 300 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1KMJ4HB7TF127427",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8ab4ff12891c.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLE 300 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1KMJ4HB2TF131160",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9ef0383877ae.html",
       "condition": "new"
@@ -7503,12 +7629,6 @@
       "condition": "new"
     },
     {
-      "name": "CLE Cabriolet 300 4MATIC2026 Mercedes-Benz",
-      "vin": "W1KMK4HB9TF127491",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0b3d410e594a.html",
-      "condition": "new"
-    },
-    {
       "name": "CLE 450 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1KMJ6BB6VF138961",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/81e7e07d712a.html",
@@ -7524,12 +7644,6 @@
       "name": "CLE Cabriolet 300 4MATIC2027 Mercedes-Benz",
       "vin": "W1KMK4HB2VF136309",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0cdf2dafcecb.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
-      "vin": "W1KMJ6CB7VF136974",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3463f60da162.html",
       "condition": "new"
     },
     {
@@ -7606,12 +7720,6 @@
     },
     {
       "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
-      "vin": "W1KMJ6CB9VF136488",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/11b50641578e.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
       "vin": "W1KMJ6CB9VF138631",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/de40a83fc516.html",
       "condition": "new"
@@ -7671,12 +7779,6 @@
       "condition": "new"
     },
     {
-      "name": "CLE 450 4MATIC Coupe2027 Mercedes-Benz",
-      "vin": "W1KMJ6BB7VF142517",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3648e99358c5.html",
-      "condition": "new"
-    },
-    {
       "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
       "vin": "W1KMJ6CB9VF137222",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/927607a3052b.html",
@@ -7686,12 +7788,6 @@
       "name": "CLE 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1KMJ4HB6VF146781",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/905c0cbc87e1.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
-      "vin": "W1KMJ6CB9VF145529",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9e9a09c3f8cc.html",
       "condition": "new"
     },
     {
@@ -7755,6 +7851,60 @@
       "condition": "new"
     },
     {
+      "name": "CLE 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ4HB3VF145541",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/51a81248916c.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE Cabriolet AMG 53 4MATIC2027 Mercedes-Benz",
+      "vin": "W1KMK6CB0VF144590",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e43bed043439.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6CBXVF145569",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e51d1e62af34.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE 450 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6BB1VF150516",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d651267e615c.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE 450 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6BBXVF152457",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/980755a2d7c4.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ4HB6VF153102",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5566a05fe4ba.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6CB8VF153119",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/90154af646e8.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE 450 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6BBXVF139031",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9f08c86b70d8.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE AMG 53 4MATIC+ Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6CBXVF148181",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3f613bcab9d8.html",
+      "condition": "new"
+    },
+    {
       "name": "E-Class E 350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB6SA156992",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cfaa6d056ce3.html",
@@ -7782,12 +7932,6 @@
       "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF4HBXTA196834",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/48a53df04e1f.html",
-      "condition": "new"
-    },
-    {
-      "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KLF4HBXTA222915",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d5f60addef79.html",
       "condition": "new"
     },
     {
@@ -7840,20 +7984,8 @@
     },
     {
       "name": "E-Class 450 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KLF6BB4TA245854",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/46b0328a4ea8.html",
-      "condition": "new"
-    },
-    {
-      "name": "E-Class 450 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF6BB5TA240663",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/36a952c4bb8a.html",
-      "condition": "new"
-    },
-    {
-      "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KLF4HB9TA248390",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8ce3551adccc.html",
       "condition": "new"
     },
     {
@@ -7878,12 +8010,6 @@
       "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF4HB8TA254360",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/02294dfdad08.html",
-      "condition": "new"
-    },
-    {
-      "name": "E-Class 450 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KLF6BB5TA265398",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f2d115f22ec6.html",
       "condition": "new"
     },
     {
@@ -7917,12 +8043,6 @@
       "condition": "new"
     },
     {
-      "name": "E-Class 450 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KLF6BB8TA293079",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/585354218b8a.html",
-      "condition": "new"
-    },
-    {
       "name": "E-Class AMG 53 HYBRID Wagon2026 Mercedes-Benz",
       "vin": "W1KLH6DB6TA242221",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/975a499bf277.html",
@@ -7932,12 +8052,6 @@
       "name": "E-Class 450 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF6BB6TA222625",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1eb6087f7861.html",
-      "condition": "new"
-    },
-    {
-      "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KLF4HB5TA282326",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/70402a0aacb9.html",
       "condition": "new"
     },
     {
@@ -7971,15 +8085,15 @@
       "condition": "new"
     },
     {
-      "name": "E-Class AMG 53 HYBRID Wagon2026 Mercedes-Benz",
-      "vin": "W1KLH6DB1TA293819",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c6fb560df462.html",
-      "condition": "new"
-    },
-    {
       "name": "E-Class 450 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF6BB2TA262376",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9007df13cbdc.html",
+      "condition": "new"
+    },
+    {
+      "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KLF4HB9TA248390",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5b0df0fc174f.html",
       "condition": "new"
     },
     {
@@ -8022,12 +8136,6 @@
       "name": "E-Class 350 4MATIC2027 Mercedes-Benz",
       "vin": "W1KLF4HB2VA315172",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/da3dd9f1f89c.html",
-      "condition": "new"
-    },
-    {
-      "name": "E-Class 450 4MATIC2027 Mercedes-Benz",
-      "vin": "W1KLF6BB7VA313535",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b4029abdcce6.html",
       "condition": "new"
     },
     {
@@ -8104,14 +8212,38 @@
     },
     {
       "name": "E-Class 450 4MATIC2027 Mercedes-Benz",
-      "vin": "W1KLF6BB0VA336090",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cac5d90db0c0.html",
+      "vin": "W1KLF6BBXVA327798",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d8c835caad26.html",
       "condition": "new"
     },
     {
-      "name": "EQB 300 4M SUV2025 Mercedes-Benz",
-      "vin": "W1N9M0KB9SN137687",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/df6fc2bede56.html",
+      "name": "E-Class 450 4MATIC All-Terrain2027 Mercedes-Benz",
+      "vin": "W1KLH6FB2VA336032",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f47b47f150e1.html",
+      "condition": "new"
+    },
+    {
+      "name": "E-Class 450 4MATIC2027 Mercedes-Benz",
+      "vin": "W1KLF6BB8VA345720",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b5681ed4fbdd.html",
+      "condition": "new"
+    },
+    {
+      "name": "E-Class 450 4MATIC2027 Mercedes-Benz",
+      "vin": "W1KLF6BBXVA344584",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b8950cfeb5a4.html",
+      "condition": "new"
+    },
+    {
+      "name": "E-Class 350 4MATIC2027 Mercedes-Benz",
+      "vin": "W1KLF4HBXVA344984",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/89cefb81515f.html",
+      "condition": "new"
+    },
+    {
+      "name": "E-Class AMG 53 E2027 Mercedes-Benz",
+      "vin": "W1KLF6DB5VA310484",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b162875ccf45.html",
       "condition": "new"
     },
     {
@@ -8134,26 +8266,8 @@
     },
     {
       "name": "EQB 300 4M SUV2025 Mercedes-Benz",
-      "vin": "W1N9M0KB6SN146279",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0de51ee50cd0.html",
-      "condition": "new"
-    },
-    {
-      "name": "EQB 300 4M SUV2025 Mercedes-Benz",
       "vin": "W1N9M0KB9SN139911",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ca6e83b5ca7d.html",
-      "condition": "new"
-    },
-    {
-      "name": "EQB 300 4M SUV2025 Mercedes-Benz",
-      "vin": "W1N9M0KB3SN138768",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e7b680a691f9.html",
-      "condition": "new"
-    },
-    {
-      "name": "EQB 300 4M SUV2025 Mercedes-Benz",
-      "vin": "W1N9M0KB5SN132034",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/24ff4c388c9f.html",
       "condition": "new"
     },
     {
@@ -8181,33 +8295,21 @@
       "condition": "new"
     },
     {
-      "name": "EQE 320 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KEG1CB8TF077226",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/943246f76df3.html",
-      "condition": "new"
-    },
-    {
       "name": "EQS 450 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KCG2EB4SA051566",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/340786b0a01a.html",
       "condition": "new"
     },
     {
+      "name": "EQS 450 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KCG2EB8TA054732",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/571af1c3efaa.html",
+      "condition": "new"
+    },
+    {
       "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
       "vin": "W1Y4VCHYXST214358",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b4f71249c2d0.html",
-      "condition": "new"
-    },
-    {
-      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1Y4VCHY6ST215717",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5fdb2a424b08.html",
-      "condition": "new"
-    },
-    {
-      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1Y4VCHY8ST218084",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d75df553198e.html",
       "condition": "new"
     },
     {
@@ -8290,6 +8392,12 @@
     },
     {
       "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1Y4VCHYXST218295",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/765b40b11558.html",
+      "condition": "new"
+    },
+    {
+      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
       "vin": "W1Y4VCHYXST219057",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3851ee9f77de.html",
       "condition": "new"
@@ -8298,6 +8406,24 @@
       "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
       "vin": "W1Y4VCHYXST216031",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c21ecc4662ad.html",
+      "condition": "new"
+    },
+    {
+      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1Y4VCHY9ST213024",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d49c6ad1ace8.html",
+      "condition": "new"
+    },
+    {
+      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1Y4VCHY1ST210683",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0de1a66db13e.html",
+      "condition": "new"
+    },
+    {
+      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1Y4VCHYXST212707",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5a523b518c97.html",
       "condition": "new"
     },
     {
@@ -8352,6 +8478,12 @@
     },
     {
       "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5AB0VX095022",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dd45ce878986.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
       "vin": "W1NWH5AB7VX104217",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8987281fa6ce.html",
       "condition": "new"
@@ -8381,9 +8513,39 @@
       "condition": "new"
     },
     {
-      "name": "GLA 250 4MATIC SUV2025 Mercedes-Benz",
-      "vin": "W1N4N4HBXSJ744727",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5f97651ce04d.html",
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5AB9VX106549",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/eeea736da727.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5AB7VX106775",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/34308f2a760c.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5AB2VX095569",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3241fa60c64b.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5AB8VX107403",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f6a3f57d67b7.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5ABXVX107158",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bf0e2a576e63.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5ABXVX106463",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a36498b69819.html",
       "condition": "new"
     },
     {
@@ -8396,12 +8558,6 @@
       "name": "GLA 250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4N4HB6SJ704385",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2c36581a9247.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2025 Mercedes-Benz",
-      "vin": "W1N4N4HBXSJ702736",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1560b7619556.html",
       "condition": "new"
     },
     {
@@ -8448,20 +8604,8 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB2TJ832673",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1a58217209e6.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB7TJ795748",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bb7ac9077640.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB7TJ816078",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cd4347760cab.html",
       "condition": "new"
     },
     {
@@ -8474,12 +8618,6 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB6TJ814161",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3aa0b876fb37.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HBXTJ833439",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/13bbb967d736.html",
       "condition": "new"
     },
     {
@@ -8526,12 +8664,6 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB2TJ772863",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/53360092be74.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB9TJ784931",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e27ae1784924.html",
       "condition": "new"
@@ -8558,12 +8690,6 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB3TJ832567",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/90b0a090c891.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB7TJ834788",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6e0d7ecddd13.html",
       "condition": "new"
     },
     {
@@ -8622,20 +8748,8 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB6TJ866261",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a0c4abef02db.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB7TJ802505",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3f8ee17f463c.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB0TJ866532",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/45084eea2e9f.html",
       "condition": "new"
     },
     {
@@ -8682,12 +8796,6 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB5TJ871063",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f5730649ed6c.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB4TJ881695",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a466ba331f92.html",
       "condition": "new"
@@ -8708,6 +8816,12 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB1TJ876681",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6c13ade87d5d.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB7TJ884882",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d5f5c93ad980.html",
       "condition": "new"
     },
     {
@@ -8744,6 +8858,12 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB7TJ883571",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/443dbef83fb9.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB0TJ885002",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/32bfe10e5a88.html",
       "condition": "new"
     },
     {
@@ -8981,12 +9101,6 @@
       "condition": "new"
     },
     {
-      "name": "GLA AMG 35 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N5BB8TJ910372",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/03b064c174a6.html",
-      "condition": "new"
-    },
-    {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB9TJ888657",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a5460a2d88f0.html",
@@ -9038,12 +9152,6 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB1TJ904866",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b4cda5c785fe.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB0TJ906723",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d5b69b0585ca.html",
       "condition": "new"
     },
     {
@@ -9122,12 +9230,6 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HBXTJ833263",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/48b70b93f462.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB4TJ905509",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/29d07c76f2d2.html",
       "condition": "new"
     },
     {
@@ -9270,12 +9372,6 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB4TJ904912",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/367310b6757f.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB5TJ893368",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a4960c8f7608.html",
       "condition": "new"
@@ -9318,20 +9414,8 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB2TJ889763",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a1ad113cb8c0.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB4TJ905283",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cacace220edc.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB4TJ905199",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0847183d79fa.html",
       "condition": "new"
     },
     {
@@ -9390,8 +9474,38 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB1TJ905743",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f93e8b94e844.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB7TJ905858",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8a6a347b3952.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB5TJ906555",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0084371ace54.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB9TJ873799",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/aeef73fde5fd.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB5TJ884752",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/155279b63681.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB7TJ905469",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0840cb319807.html",
       "condition": "new"
     },
     {
@@ -9402,8 +9516,20 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB9TJ888383",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9910fe52966f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB0TJ905927",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/abd53d41c2bc.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB5TJ905440",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9e4109de3ed5.html",
       "condition": "new"
     },
     {
@@ -9422,12 +9548,6 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HBXTJ884326",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/99e9eb657f33.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB2TJ886605",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ab288acfbee7.html",
       "condition": "new"
     },
     {
@@ -9570,12 +9690,6 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB8TW449360",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2233a99903ac.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB1TW437647",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bce33d134aea.html",
       "condition": "new"
@@ -9696,12 +9810,6 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB3TW492858",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/63399c534f5b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB0TW490212",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0940c4bd814f.html",
       "condition": "new"
@@ -9768,12 +9876,6 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB7TW484777",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dd265349804b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB8TW489020",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/12e3695dee85.html",
       "condition": "new"
@@ -9804,12 +9906,6 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HBXTW488774",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1849f38904e8.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB7TW483774",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6385ae9e4682.html",
       "condition": "new"
@@ -9828,12 +9924,6 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HBXTW480299",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a3ffc11bb6b2.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB9TW488992",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/19d6ab594c4b.html",
       "condition": "new"
@@ -9842,12 +9932,6 @@
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB5TW487290",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6f76b9032602.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB7TW478669",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/538955832501.html",
       "condition": "new"
     },
     {
@@ -9902,12 +9986,6 @@
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB8TW482004",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d9145b332e8b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB2TW480863",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ca3a86aaf474.html",
       "condition": "new"
     },
     {
@@ -10020,18 +10098,6 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB1TW494124",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b87e3716bcf7.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB6TW488075",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7f46edcb18af.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB2TW485870",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6bce58d4dea1.html",
       "condition": "new"
@@ -10056,26 +10122,164 @@
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB7TW487503",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5768b3c5a5dc.html",
+      "vin": "W1N4M4HB8TW489051",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/191b7be483da.html",
       "condition": "new"
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB9TW479144",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a1dd56c969de.html",
+      "vin": "W1N4M4HB1TW481339",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/818ba02cc662.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB1TW481308",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/733dc16e0e66.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB4TW481139",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e3e74740722d.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB3TW489975",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2ebb6928d189.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB5TW479898",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c906b0418bf9.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB8TW486036",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b1775f693544.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB1TW486041",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bbf8c0ecfd89.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB2TW486033",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c5aa5ffc960a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HBXTW489620",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ee84f4619ac1.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB0TW493661",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/07e0e0962df1.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB5TW493896",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4d7ff34df9a0.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB1TW483771",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/938d27ce28d6.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB9TW488037",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/581b11443df7.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB2TW489305",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bc9e01eda0d1.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB4TW489063",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5c35675e7f96.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB1TW488033",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/09b6b5dd4d97.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB3TW494738",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a1a4f335700c.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB9TW489298",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/80f7810bf17a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB9TW489303",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ed6bb199e55a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB0TW489304",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b6b624c76ed6.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HBXTW484031",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/73be38d678c9.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB2TW486324",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c54a3e0a3cbf.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB4TW491511",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/12e41165f111.html",
       "condition": "new"
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HBXTW486586",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/813bbd69f449.html",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4b7213de88a1.html",
       "condition": "new"
     },
     {
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB8TW489051",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/191b7be483da.html",
+      "vin": "W1N4M4HB3TW487305",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6f080dcdeca8.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4M4HB7TW487503",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/15bcf494254c.html",
       "condition": "new"
     },
     {
@@ -10136,6 +10340,12 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB0TF478102",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bf00c0b00407.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB0TF469660",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a2aec574eed4.html",
       "condition": "new"
     },
     {
@@ -10205,15 +10415,15 @@
       "condition": "new"
     },
     {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB3TF486324",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/da6d0d8e37b2.html",
+      "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM8HB1TF531879",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b363c6bd186d.html",
       "condition": "new"
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB3TF486307",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d081bd3df3f7.html",
+      "vin": "W1NKM4HB3TF486324",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/da6d0d8e37b2.html",
       "condition": "new"
     },
     {
@@ -10250,24 +10460,6 @@
       "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM8HB2TF553552",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/103a45cced48.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB5TF544028",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/88108af1c291.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM8HB7TF527965",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9364138705b1.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB6TF526007",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/46657a2d047f.html",
       "condition": "new"
     },
     {
@@ -10326,18 +10518,6 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB3TF490079",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e8c12e6a8e29.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1NKJ4HB8TF519696",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/72fb94db1e61.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB1TF536881",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c3d9ff420dba.html",
       "condition": "new"
@@ -10352,12 +10532,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB7TF526243",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0d60881861ad.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB0TF519229",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fabbc4d4aa50.html",
       "condition": "new"
     },
     {
@@ -10394,12 +10568,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB5TF555157",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f0a4a93a88e8.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB1TF519966",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6e9a39a86b0f.html",
       "condition": "new"
     },
     {
@@ -10487,12 +10655,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB0TF562744",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/51b8e7f74821.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM8HB7TF591178",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0671bb16898f.html",
@@ -10518,20 +10680,8 @@
     },
     {
       "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM8HB9TF592963",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/66a9f8d822fc.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM8HB6TF614269",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/833298b27524.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB0TF600134",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2713bb4fb0b3.html",
       "condition": "new"
     },
     {
@@ -10544,6 +10694,12 @@
       "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM8HB5TF590112",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/620254f4733d.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB8TF600415",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4a49c21fbea7.html",
       "condition": "new"
     },
     {
@@ -10583,12 +10739,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1NKJ4HB8TF530066",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6ef4d421d548.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB8TF627274",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cce28bf67df6.html",
@@ -10616,12 +10766,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB6TF591097",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2aef6ea8505b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB7TF592176",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/973a0d453cb0.html",
       "condition": "new"
     },
     {
@@ -10668,20 +10812,8 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB0TF540372",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6069569801de.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB4TF556428",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9d928b31e77f.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB3TF598413",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/045d39d807b0.html",
       "condition": "new"
     },
     {
@@ -10700,12 +10832,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB7TF587026",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/465bb7bda3a6.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB4TF520559",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/181486f04e4d.html",
       "condition": "new"
     },
     {
@@ -10734,14 +10860,14 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB6TF617617",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bf106f1d23ef.html",
+      "vin": "W1NKM4HB9TF608166",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/926b31a5dee2.html",
       "condition": "new"
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB9TF608166",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/926b31a5dee2.html",
+      "vin": "W1NKM4HB8TF573779",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b028da0c161c.html",
       "condition": "new"
     },
     {
@@ -10763,39 +10889,9 @@
       "condition": "new"
     },
     {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB9TF625131",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/59bb5ef041fd.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB1TF625771",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/96a2e60e1b74.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB2TF480904",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0c22412ee4b7.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM8HBXTF619149",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9ca27237510f.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB6TF628066",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1001dcd8c04f.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM5GB1TF530571",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/73a145e4275c.html",
       "condition": "new"
     },
     {
@@ -10820,12 +10916,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HBXTF612260",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d9c223ea2777.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB3TF611743",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7cbc39a6599c.html",
       "condition": "new"
     },
     {
@@ -10925,12 +11015,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM8HB5TF626767",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/eaa39586416e.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB2TF569503",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/94ea82095026.html",
@@ -10944,8 +11028,8 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB2TF644037",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/41ee103ee157.html",
+      "vin": "W1NKM4HB4TF639244",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/73ba0dba6e48.html",
       "condition": "new"
     },
     {
@@ -11052,12 +11136,6 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB1TF634714",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bfa565e97042.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB2TF522844",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/986d2e528242.html",
       "condition": "new"
@@ -11072,6 +11150,12 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB4TF550368",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2d8bda122245.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM8HB5TF534090",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/520c233f27c9.html",
       "condition": "new"
     },
     {
@@ -11114,12 +11198,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB1TF633224",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9716ad026fee.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB3TF634164",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/440b5f316a23.html",
       "condition": "new"
     },
     {
@@ -11172,12 +11250,6 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB2TF539515",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/868c0c378fbb.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB3TF640871",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1a444995e049.html",
       "condition": "new"
@@ -11208,8 +11280,20 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HBXTF617281",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/91e915c31cd7.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HBXTF575856",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d5b89d25e0ba.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB8TF609177",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/12e2a3bb4582.html",
       "condition": "new"
     },
     {
@@ -11274,20 +11358,8 @@
     },
     {
       "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1NKJ4HB0TF468551",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/faa65189c0c9.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1NKJ4HB5TF515251",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/59e208c47f8e.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB9TF517818",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/82ced6c3be72.html",
       "condition": "new"
     },
     {
@@ -11316,20 +11388,8 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM4HB7TF590282",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/da472c81230b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB4TF632858",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5ccde94f47a6.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC AMG 43 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1NKM8HB7TF515170",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/375cf6949a0c.html",
       "condition": "new"
     },
     {
@@ -11388,14 +11448,32 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB3TF628168",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3499904f9573.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB5TF624350",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cf64e69408e6.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "W1NKJ4HB6TF530678",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4ee50ca79778.html",
       "condition": "new"
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB7TF619215",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dbfc7539375e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB7TF583607",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/92b94e8beb4a.html",
       "condition": "new"
     },
     {
@@ -11418,6 +11496,12 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB4TF598601",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/203676deff13.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB0TF518307",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3e5398fc6d27.html",
       "condition": "new"
@@ -11432,6 +11516,36 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB8TF522136",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fdb6bb00966e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB2TF480904",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3deff92819cd.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "W1NKJ4HB8TF643421",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/de2cb61a31ca.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB6TF617617",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/022cbe6d40bc.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC AMG 43 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "W1NKJ8HB2TF601690",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3c5ff40170f9.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB6TF526007",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/196796bab89e.html",
       "condition": "new"
     },
     {
@@ -11528,12 +11642,6 @@
       "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1NKJ4HB8VF656298",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c5ebb41ed12d.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB6VF654516",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c5bcf2d6f9a8.html",
       "condition": "new"
     },
     {
@@ -11639,27 +11747,9 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB0VF654351",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/de3f0a03e558.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB2VF650343",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/100786f4fbd3.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB8VF655019",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ac3de77de11e.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB7VF654086",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9d36cbb01443.html",
       "condition": "new"
     },
     {
@@ -11777,12 +11867,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB9VF647317",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2d7c76806927.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB9VF660898",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f92881229e79.html",
@@ -11861,12 +11945,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB6VF657285",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9e6a54339df3.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB7VF661256",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cdcfbe325d0a.html",
@@ -11918,12 +11996,6 @@
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB7VF661189",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/670995082222.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB6VF664480",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1e29dd76dcac.html",
       "condition": "new"
     },
     {
@@ -12060,12 +12132,6 @@
     },
     {
       "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
-      "vin": "W1NKJ4HB0VF667442",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0fe200f76793.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1NKJ4HB7VF670466",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/81a1fcbf1c97.html",
       "condition": "new"
@@ -12086,12 +12152,6 @@
       "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM5GBXVF650825",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/48c394ec367b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM4HB8VF670676",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9b3f79e9d043.html",
       "condition": "new"
     },
     {
@@ -12206,12 +12266,6 @@
       "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1NKJ4HB3VF658282",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e3ae655679c8.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB0VF661073",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/59df94bb533b.html",
       "condition": "new"
     },
     {
@@ -12377,9 +12431,9 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB9VF667809",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f2f3963ce67e.html",
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB0VF651676",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/04543c5cb749.html",
       "condition": "new"
     },
     {
@@ -12410,6 +12464,12 @@
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB9VF669116",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1e74cbde6d18.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB2VF672729",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e9d8164b1834.html",
       "condition": "new"
     },
     {
@@ -12461,12 +12521,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB1VF664452",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d61e4997c7a1.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB9VF676356",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a7fe525be64c.html",
@@ -12479,21 +12533,9 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB3VF667255",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bb92e739fc15.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1NKJ4HB9VF666371",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e10a250e9fd0.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB4VF667913",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/63573da2508c.html",
       "condition": "new"
     },
     {
@@ -12510,20 +12552,38 @@
     },
     {
       "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB1VF667982",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ebd2426d306f.html",
+      "vin": "W1NKM5GB1VF665441",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/63a2163b22d8.html",
       "condition": "new"
     },
     {
-      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1N2M3CB6VF034159",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a97ec6fe367e.html",
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB5VF667394",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4ecc14bfe829.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB4VF661912",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/689ef27536b9.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB2VF649919",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b5920c62bea3.html",
       "condition": "new"
     },
     {
       "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1NKJ4HB5VF667775",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/921cf44cae4a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB4VF675695",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/07b8bd0ead91.html",
       "condition": "new"
     },
     {
@@ -12547,7 +12607,7 @@
     {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB4VF665961",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/68e595a89532.html",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4ea31381cdd3.html",
       "condition": "new"
     },
     {
@@ -12557,15 +12617,27 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB9VF665056",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fcc200b52925.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB9VF675112",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9565757ab523.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB9VF032180",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ae792198ba63.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB1VF668310",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9400dc902319.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB4VF663490",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/010f7f448465.html",
       "condition": "new"
     },
     {
@@ -12593,12 +12665,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GB1VF685205",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6da00ea0f69a.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB7VF675139",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cbefccf8fe9a.html",
@@ -12617,6 +12683,18 @@
       "condition": "new"
     },
     {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB5VF683823",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/65154e65e0c3.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB2VF686056",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/73a9b10b8d83.html",
+      "condition": "new"
+    },
+    {
       "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
       "vin": "W1NKJ4HB5VF685998",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a8d19a12b624.html",
@@ -12624,8 +12702,14 @@
     },
     {
       "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM5GBXVF688507",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/84e1ed8e0b8b.html",
+      "vin": "W1NKM5GB0VF663874",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/37f49ab8ddbe.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB7VF689171",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/42265df38461.html",
       "condition": "new"
     },
     {
@@ -12644,6 +12728,228 @@
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HBXVF687026",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/29c5cd49e582.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB9VF684658",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/aabc646b0488.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB1VF676912",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2333fb9c679e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB0VF679596",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/10ecfcc4ca68.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB2VF689191",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/548618b7d5a6.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB8VF677538",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bd80404e0f0e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB4VF674403",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8fb77e046a51.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB6VF683815",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c37db8a6a356.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB5VF686082",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/960078e03f9c.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB7VF688330",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4a0a8f934198.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB4VF687918",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1d6ebb059dc2.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB6VF692054",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a5bcc0e3b16f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC AMG 53 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ7EB5VF687496",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f7dde2e02e20.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB8VF689039",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8f40e999b2fa.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB5VF688665",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a4fe70c5da3a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB3VF690200",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dec039afffeb.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB2VF688025",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5557453c8ed6.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB4VF687555",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cb47b5b3d239.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB6VF695357",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c5da52b2f8e4.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GBXVF688944",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/73f595b38617.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HBXVF692154",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/333e6921bedb.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB6VF688433",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fdefcd0b7136.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GBXVF689110",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ff06de891a17.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB9VF658920",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9a99aa86cdaa.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB2VF690535",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2ad84a01b17a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB3VF690401",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2277ea3ab526.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB1VF033145",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0d5c98a43370.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB0VF695063",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8e558d8fc778.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB1VF690347",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/94f7ee973f60.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB5VF030331",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c43e7e167587.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB7VF654086",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7f53c89271dd.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CBXVF034312",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/08039053776f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB1VF667982",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0d1ae8c176db.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC AMG 53 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ7EBXVF685792",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ec3a9b665c70.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB3VF033163",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b5ae4e56397a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB5VF030300",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6b1b0b95c67c.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1NKJ4HB1VF677431",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1330bf8b1014.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM5GB9VF647317",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a66faa48d03d.html",
       "condition": "new"
     },
     {
@@ -12671,6 +12977,12 @@
       "condition": "new",
       "price": 126260.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "GLE Coupe 450 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "4JGFD6FB8VB752076",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fde5df2629e9.html",
+      "condition": "new"
     },
     {
       "name": "GLE Coupe 450 4MATIC Coupe2027 Mercedes-Benz",
@@ -12745,12 +13057,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB8TB518748",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a73e4990396f.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFD6BB1TB518753",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4dc92cba1d52.html",
@@ -12760,12 +13066,6 @@
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB0TB513964",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/93b8145f59ae.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB2TB532084",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/043e4e75b59d.html",
       "condition": "new"
     },
     {
@@ -12799,12 +13099,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB6TB556141",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2142035eae64.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 450 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "4JGFD5KB1TB552508",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/30dd24f892a1.html",
@@ -12826,12 +13120,6 @@
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BB4TB525329",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8047db85b623.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB7TB578347",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/af213dcdc71c.html",
       "condition": "new"
     },
     {
@@ -12937,12 +13225,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB7TB522018",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7b8ea5248095.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 450 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "4JGFD5KB3TB593898",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6a0612eb47fe.html",
@@ -13004,12 +13286,6 @@
     },
     {
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB7TB601619",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dfe1eace9d86.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB6TB601756",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d6ce8400fc59.html",
       "condition": "new"
@@ -13018,12 +13294,6 @@
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB3TB606462",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f52c388f141a.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FE5TB603447",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e573226e5758.html",
       "condition": "new"
     },
     {
@@ -13081,6 +13351,12 @@
       "condition": "new"
     },
     {
+      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD6BB5TB610366",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/37682c854ac4.html",
+      "condition": "new"
+    },
+    {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB4TB552271",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d15bb7f26ab3.html",
@@ -13096,12 +13372,6 @@
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB9TB611010",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/527ff200ce9a.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB2TB616887",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b605d4c70744.html",
       "condition": "new"
     },
     {
@@ -13123,12 +13393,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB8TB620847",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6ccd4d03d046.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB3TB606476",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/48758d8b7c76.html",
@@ -13144,12 +13408,6 @@
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BB0TB620826",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a5a41ffbf3ba.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KB3TB621219",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/78a7f9fadb8f.html",
       "condition": "new"
     },
     {
@@ -13177,12 +13435,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KB6TB557855",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1602f5c88077.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BB7TB632679",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c3acd6c5ba6d.html",
@@ -13198,12 +13450,6 @@
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BB8TB625210",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f79da73bb79e.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB9TB632621",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/eaa5e7d28fa6.html",
       "condition": "new"
     },
     {
@@ -13315,12 +13561,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KB1TB665333",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9d062cc61262.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FE2TB663766",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0f644116af9f.html",
@@ -13363,24 +13603,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB3TB665754",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c93dc7a3c62d.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB3TB674586",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8664f68939bb.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB5TB673117",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/85a25cd88fab.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB8TB665317",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c90c3dfcdd9a.html",
@@ -13408,18 +13630,6 @@
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB6TB667440",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/98b808c44d2c.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB0TB645420",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2515d4c6461b.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB4TB667453",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/db45d90a56e5.html",
       "condition": "new"
     },
     {
@@ -13456,24 +13666,6 @@
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BBXTB673047",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e0fa836b9ab1.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB7TB678883",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3fe8eba3deed.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB8TB666208",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ed1b88847c28.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB9TB635853",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d860d8a7968b.html",
       "condition": "new"
     },
     {
@@ -13544,12 +13736,6 @@
     },
     {
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB2TB693387",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/451552682bef.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BB5TB692699",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7b2cf6732f2f.html",
       "condition": "new"
@@ -13582,12 +13768,6 @@
       "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFB6BB3TB689249",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0ba724fee0f7.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB6TB692713",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b795ccf893df.html",
       "condition": "new"
     },
     {
@@ -13651,18 +13831,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KBXTB559785",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/28a981200a95.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KB2TB689267",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/050a3090a479.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB2TB695456",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/987a8718e633.html",
@@ -13688,12 +13856,6 @@
     },
     {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB8TB612987",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6b625fc60178.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB8TB698432",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/220e826445d8.html",
       "condition": "new"
@@ -13714,12 +13876,6 @@
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB9TB697533",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/016b97772681.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KBXTB699013",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9f2b8403ca74.html",
       "condition": "new"
     },
     {
@@ -13910,12 +14066,6 @@
     },
     {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB4TB720636",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a15641052b75.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB6TB721884",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3955ea011594.html",
       "condition": "new"
@@ -13940,12 +14090,6 @@
     },
     {
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB2TB711123",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e223c78c6b83.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB7TB714292",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f4987a9ce984.html",
       "condition": "new"
@@ -13960,12 +14104,6 @@
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB8TB717450",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/097705f96eac.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB6TB717303",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/df84ddcb9d08.html",
       "condition": "new"
     },
     {
@@ -13984,12 +14122,6 @@
       "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
       "vin": "4JGFD6BB2TB715754",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0382d8c623df.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
-      "vin": "4JGFD6BB5TB714825",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5ebf70804c98.html",
       "condition": "new"
     },
     {
@@ -14143,12 +14275,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KB2TB674672",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c8b5157d88aa.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FE4TB678348",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a4baee723406.html",
@@ -14239,9 +14365,69 @@
       "condition": "new"
     },
     {
+      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB1TB678829",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d34af54237fe.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB7TB695022",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/15a50fdf3eea.html",
+      "condition": "new"
+    },
+    {
       "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB5KE4TB678233",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/aa56d8016e89.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD5KB3TB593433",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/080e8a566e0f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD5KBXTB588875",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/271922ff75a1.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB8TB666208",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ced5d20a2c8a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB2TB616887",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9402d221ec93.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB5KBXTB699013",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/362721a93376.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
+      "vin": "4JGFB6BB8TB620847",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4ff5a31604b2.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD6BB2TB711123",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/655a49c295f5.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD6BB3TB665754",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/725b240e59dd.html",
       "condition": "new"
     },
     {
@@ -14264,12 +14450,6 @@
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FB5VB744040",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/510240ab998f.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB6FBXVB752893",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5e3c781b70d4.html",
       "condition": "new"
@@ -14284,12 +14464,6 @@
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB6FBXVB743966",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a34b878acf5a.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FB6VB748226",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/13c1b7b48a0e.html",
       "condition": "new"
     },
     {
@@ -14360,8 +14534,8 @@
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FB4VB744126",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2f9d98b31e51.html",
+      "vin": "4JGFB6FB3VB748216",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/719c1f738aa5.html",
       "condition": "new"
     },
     {
@@ -14420,6 +14594,12 @@
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB6VB748288",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2f836fd7c3a1.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB6FB7VB748235",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/911bb913d769.html",
       "condition": "new"
@@ -14474,14 +14654,14 @@
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FB4VB748256",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3677903e4429.html",
+      "vin": "4JGFB6FB9VB748222",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d65f86252d7c.html",
       "condition": "new"
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FB9VB748222",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d65f86252d7c.html",
+      "vin": "4JGFB6FB3VB752881",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/09cdb00b797a.html",
       "condition": "new"
     },
     {
@@ -14528,8 +14708,8 @@
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FBXVB748228",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/99d8b6afae9a.html",
+      "vin": "4JGFB6FB4VB762500",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/884188769a8b.html",
       "condition": "new"
     },
     {
@@ -14594,8 +14774,8 @@
     },
     {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB6FB2VB748224",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0ef60c500c1b.html",
+      "vin": "4JGFB6FB8VB748227",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/415bdb81fbac.html",
       "condition": "new"
     },
     {
@@ -14636,6 +14816,18 @@
     },
     {
       "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB3VB762890",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e59edfeeca0a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB7VB762486",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6a4b08618d29.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB7AB6VB767453",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0a2c69561ab9.html",
       "condition": "new"
@@ -14653,6 +14845,24 @@
       "condition": "new"
     },
     {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB8VB769837",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8d8b88ff016f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB9VB773623",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/79adff8b196b.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB8VB769773",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/23192156a4d8.html",
+      "condition": "new"
+    },
+    {
       "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB7AB8VB767390",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0442749c1211.html",
@@ -14662,6 +14872,12 @@
       "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB7ABXVB767553",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/03cc9ac8d910.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB8VB762755",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c973ee55c9b6.html",
       "condition": "new"
     },
     {
@@ -14686,6 +14902,156 @@
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB6FB0VB766589",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/382d3639149b.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AE9VB767523",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/969975bcda83.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB0VB769847",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ec585c03ad06.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AE4VB767543",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f0ccfead8dce.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AEXVB767563",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/51b5ef1b36fc.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB1VB769727",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9aaf37b28827.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB3VB769826",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6576acf97e0f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB2VB767448",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3de24f6a09af.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB1VB767439",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8667696afa12.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB1VB770201",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/56e8e38374c4.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB4VB766382",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/dd12da7712f4.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB7VB769912",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3b53981f318f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB1VB769923",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/50fd6e3eb634.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB6VB767503",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fe4dd17ac82c.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB3VB774377",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3d892ebffbc8.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB2VB766364",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/68c868c940e0.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE AMG 53e 4MATIC+ SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7DB5VB774356",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7f0d1b903fb8.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7ABXVB774731",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8d30c1b343a4.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB3VB777017",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/fd37c477b3ab.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB9VB773864",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8be40237ccf3.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB5VB762468",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/383ef47f7827.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE AMG 53e 4MATIC+ SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7DB3VB774369",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/91befff78032.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB0VB776892",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/75d24c138bf6.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB6VB767582",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/60708993d126.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB6FB4VB773867",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/188844ce58bd.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB6VB767372",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/09db74b161bd.html",
       "condition": "new"
     },
     {
@@ -14750,12 +15116,6 @@
     },
     {
       "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFF5KEXTB576973",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2c734d4e277a.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFF5KE8TB577846",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9fc581891870.html",
       "condition": "new"
@@ -14764,12 +15124,6 @@
       "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFF5KE9TB580870",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/81feb0692528.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFF5KE3TB583053",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6cad06199172.html",
       "condition": "new"
     },
     {
@@ -14798,12 +15152,6 @@
     },
     {
       "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFF5KE1TB612971",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/19dfb4a14be0.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFF5KE5TB635301",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2c442686a2a1.html",
       "condition": "new"
@@ -14821,12 +15169,6 @@
       "condition": "new"
     },
     {
-      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFF5KE4TB678768",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/197f80164401.html",
-      "condition": "new"
-    },
-    {
       "name": "GLS 580 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFF8FE7TB588493",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6df5065a33bd.html",
@@ -14840,26 +15182,32 @@
     },
     {
       "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFF5KE3TB710352",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5bc4983d68d0.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFF5KE1TB624506",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bdb7a08d9208.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFF5KE8TB624521",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3369f6750d36.html",
       "condition": "new"
     },
     {
       "name": "GLS AMG 63 4MATIC+ SUV2026 Mercedes-Benz",
       "vin": "4JGFF8KE9TB546008",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9a1ff01e9183.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFF5KE1TB612971",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3dc1396cf78e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFF5KE3TB583053",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1574dd238fa5.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFF5KEXTB553077",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0e93d66538a9.html",
       "condition": "new"
     },
     {
@@ -14924,6 +15272,18 @@
     },
     {
       "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFF6FE2VB748500",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/24b6926e9934.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFF6FE6VB752811",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a02de2543bd8.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFF6FE8VB748503",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/6b78f13fc6e9.html",
       "condition": "new"
@@ -14966,6 +15326,12 @@
     },
     {
       "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFF6FE6VB752792",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3783ecbbc88e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFF6FE9VB748512",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/32cd73e0613a.html",
       "condition": "new"
@@ -14974,6 +15340,24 @@
       "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFF6FE3VB748506",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/79a04c562868.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFF6FE2VB774305",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cb200058aff8.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFF6FE0VB743229",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1ea46fdec0da.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLS 450 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFF6FE4VB774354",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c8441e2eef55.html",
       "condition": "new"
     },
     {
@@ -14986,12 +15370,6 @@
       "name": "S-Class 580 4MATIC LWB Sedan2026 Mercedes-Benz",
       "vin": "W1K6G7GB2TA344343",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/baab65a4d778.html",
-      "condition": "new"
-    },
-    {
-      "name": "S-Class 580 4MATIC LWB Sedan2026 Mercedes-Benz",
-      "vin": "W1K6G7GB3TA360048",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/950b5bd3bc18.html",
       "condition": "new"
     },
     {
@@ -15026,12 +15404,6 @@
     },
     {
       "name": "S-Class 580 4MATIC LWB Sedan2026 Mercedes-Benz",
-      "vin": "W1K6G7GB9TA373189",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2186bb06406c.html",
-      "condition": "new"
-    },
-    {
-      "name": "S-Class 580 4MATIC LWB Sedan2026 Mercedes-Benz",
       "vin": "W1K6G7GB0TA377843",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d7015a49eacf.html",
       "condition": "new"
@@ -15052,6 +15424,24 @@
       "name": "S-Class 580 4MATIC2027 Mercedes-Benz",
       "vin": "W1K6G7HB9VA387546",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/13420a724097.html",
+      "condition": "new"
+    },
+    {
+      "name": "S-Class 580 4MATIC2027 Mercedes-Benz",
+      "vin": "W1K6G7HB0VA401317",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8c6ba20c6bf7.html",
+      "condition": "new"
+    },
+    {
+      "name": "S-Class 580 4MATIC2027 Mercedes-Benz",
+      "vin": "W1K6G7HB2VA404722",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9e474230cb70.html",
+      "condition": "new"
+    },
+    {
+      "name": "S-Class 580 4MATIC2027 Mercedes-Benz",
+      "vin": "W1K6G7HB5VA403564",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cdef0411bdb9.html",
       "condition": "new"
     },
     {
@@ -15082,48 +15472,6 @@
       "name": "SL AMG 63 4MATIC+ Roadster2027 Mercedes-Benz",
       "vin": "W1KVK8BB4VF029797",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/866ade331501.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof AWD2025 Mercedes-Benz",
-      "vin": "W1Y4NBVY5SP766602",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c98587af0e03.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof AWD2025 Mercedes-Benz",
-      "vin": "W1Y4NBVY0SP766605",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/641b9fb18268.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1W4KBHY1SP788657",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9f6fb6285f93.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1W4KBHY3SP818466",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/df6071327d18.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1Z4KFHY9SP829367",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/42422ffc09de.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1W4KBHY8SP831388",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ae0a8e094d48.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1Y4KBHY6ST220905",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b900e991d0ac.html",
       "condition": "new"
     },
     {
@@ -15169,9 +15517,51 @@
       "condition": "new"
     },
     {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1W4KBHY3SP818466",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/56aee9bfc187.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1W4KBHY8SP831388",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/40ebc37fb4d3.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1W4KBHY1SP788657",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b45586cbff5d.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1Z4KFHY9SP829367",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2653ff9a370c.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof AWD2025 Mercedes-Benz",
+      "vin": "W1Y4NBVY5SP766602",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/893764355ab6.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof AWD2025 Mercedes-Benz",
+      "vin": "W1Y4NBVY0SP766605",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/58f8195894c0.html",
+      "condition": "new"
+    },
+    {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY0TP868394",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7cb38c6621f7.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY4TP868849",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2dba13b9878f.html",
       "condition": "new"
     },
     {
@@ -15205,6 +15595,12 @@
       "condition": "new"
     },
     {
+      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KCHY5TP874293",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/74c8d1c1900d.html",
+      "condition": "new"
+    },
+    {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY1TP874740",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/87735c0a879a.html",
@@ -15226,12 +15622,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY4TP876269",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/ef8fa8a9abd2.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY7TP876854",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cd5ec0f7a7b2.html",
       "condition": "new"
     },
     {
@@ -15260,12 +15650,6 @@
     },
     {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY0TP879458",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cc6b6aa275ee.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1W4KBHY1TP877596",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5cb9f81b802b.html",
       "condition": "new"
@@ -15280,18 +15664,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHYXTP886014",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5a06dcd0ced4.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY2TP886010",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a5da8fa8bbfb.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHYXTP885848",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c228a6587c43.html",
       "condition": "new"
     },
     {
@@ -15313,18 +15685,6 @@
       "condition": "new"
     },
     {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY1TP881354",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4b014915ee25.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY3TP881579",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/41f000484f43.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY7TP880641",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/17c48a98df6d.html",
@@ -15343,21 +15703,9 @@
       "condition": "new"
     },
     {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY8TP881037",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8dd9d7c857f0.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHY5TP887593",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d8c5cd76b11c.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY3TP885576",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1052464e76e1.html",
       "condition": "new"
     },
     {
@@ -15376,12 +15724,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY3TP884685",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1b715525078f.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY3TP887571",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4f3268f4978c.html",
       "condition": "new"
     },
     {
@@ -15472,12 +15814,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY3TP879955",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d8aa6599f09c.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY5TP891024",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7430e568b928.html",
       "condition": "new"
     },
     {
@@ -15577,12 +15913,6 @@
       "condition": "new"
     },
     {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY5TP903463",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/89c8737893d4.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHYXTP904873",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/f8be3589ae77.html",
@@ -15640,12 +15970,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY8TP903988",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bfb9b508594f.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY0TP903466",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7234c14efe99.html",
       "condition": "new"
     },
     {
@@ -15770,12 +16094,6 @@
     },
     {
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY8TP901115",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0102ef05bfd2.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHY5TP906725",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7530fdaf89ab.html",
       "condition": "new"
@@ -15806,12 +16124,6 @@
     },
     {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY6TP906176",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1374f2a3ae89.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY5TP905715",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/06c37ba88da6.html",
       "condition": "new"
@@ -15826,12 +16138,6 @@
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHY2TP914412",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/0162572a10c3.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY2TP903999",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8f39147d9286.html",
       "condition": "new"
     },
     {
@@ -15874,12 +16180,6 @@
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHYXTP908941",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/716bfa5aa6dc.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY6TP908130",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a9a60306f588.html",
       "condition": "new"
     },
     {
@@ -16027,12 +16327,6 @@
       "condition": "new"
     },
     {
-      "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHYXTP925328",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/5d08cbee09ec.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHYXTP924387",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a6435b491d67.html",
@@ -16054,12 +16348,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY8TP863217",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bc9e6b15982e.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY5TP924903",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4b82fe9fe199.html",
       "condition": "new"
     },
     {
@@ -16093,12 +16381,6 @@
       "condition": "new"
     },
     {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY5TP929996",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/17418d6973b5.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHYXTP926825",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/eca61205acef.html",
@@ -16120,12 +16402,6 @@
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHY9TP925858",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/031e1a6a92b4.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY8TP935596",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/aa7b422d0090.html",
       "condition": "new"
     },
     {
@@ -16232,6 +16508,12 @@
     },
     {
       "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY8TP927997",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1db35d9687dc.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY2TP926800",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/099369f63de5.html",
       "condition": "new"
@@ -16240,12 +16522,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY2TP930572",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8968a8d5967d.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Ext. Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KDHY2TP935640",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4228678a5b6d.html",
       "condition": "new"
     },
     {
@@ -16441,6 +16717,12 @@
       "condition": "new"
     },
     {
+      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KCHY1TP937650",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/9c29014ad5c4.html",
+      "condition": "new"
+    },
+    {
       "name": "Sprinter 2500 170 Wheelbase High Roof AWD2026 Mercedes-Benz",
       "vin": "W1Y4NCVY4TP938626",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/09b9660f5af9.html",
@@ -16621,12 +16903,6 @@
       "condition": "new"
     },
     {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY2TP957996",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d4af7206bc9c.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY5TP948046",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7f7eeb454195.html",
@@ -16684,12 +16960,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY0TP885129",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b6e71a8035d4.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY2TP872453",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7add0fb439c0.html",
       "condition": "new"
     },
     {
@@ -16771,6 +17041,12 @@
       "condition": "new"
     },
     {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY6TP943647",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/813dfa83049f.html",
+      "condition": "new"
+    },
+    {
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHY8TP935622",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cf35ef0f1e37.html",
@@ -16795,6 +17071,114 @@
       "condition": "new"
     },
     {
+      "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
+      "vin": "W1W4NBHYXTP969555",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/1b6284b110e0.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KCHY6TP872021",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/a8aa7e08770a.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY4TP966134",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/03111d52cb05.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY5TP903463",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/b156b0358135.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KCHY1TP881354",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/c0ec9fd6014b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY3TP885576",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7da5c7d538b8.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY2TP886010",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/e3100dba70ff.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHYXTP885848",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/eb534b4876ab.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KCHY3TP881579",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3d5e8caa77d2.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY0TP903466",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d1f395104ac7.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY8TP881037",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/83ddbc918477.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY0TP879458",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8248642fe28d.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KCHY6TP908130",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/7023dc73da52.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2027 Mercedes-Benz",
+      "vin": "W1Y4KBHY6VR016526",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/cb54090a488b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2027 Mercedes-Benz",
+      "vin": "W1Y4KBHY7VR016535",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/8ca396fa8858.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2027 Mercedes-Benz",
+      "vin": "W1Y4KBHY4VR017061",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/4f06ed71a7c1.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2027 Mercedes-Benz",
+      "vin": "W1Y4KBHY2VR018208",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/37431cb8d3b5.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2027 Mercedes-Benz",
+      "vin": "W1Y4KBHY0VR018207",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/2e3b3891915f.html",
+      "condition": "new"
+    },
+    {
       "name": "Sprinter 3500XD 170 Wheelbase RWD2025 Mercedes-Benz",
       "vin": "W1X8N33Y6SN328018",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/bd46db6fde15.html",
@@ -16810,6 +17194,12 @@
       "name": "Sprinter 3500XD 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y8NC3Y9TP949688",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/d7907472d4d1.html",
+      "condition": "new"
+    },
+    {
+      "name": "Sprinter 4500 170 Wheelbase RWD2025 Mercedes-Benz",
+      "vin": "W1X9N33Y8SN351854",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/new/3d6c835df9c7.html",
       "condition": "new"
     },
     {
