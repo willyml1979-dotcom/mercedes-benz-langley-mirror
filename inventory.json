@@ -1,7 +1,7 @@
 {
   "dealership": "Mercedes Benz Langley",
-  "generated_at": "2026-12-10T08:04:40",
-  "vehicle_count": 2852,
+  "generated_at": "2026-12-11T02:21:12",
+  "vehicle_count": 2861,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,6 +27,12 @@
       "name": "Integra Type S 6MT2024 Acura",
       "vin": "19UDE5G92RA800425",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/83514a71fed3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Integra Elite A-Spec CVT2024 Acura",
+      "vin": "19UDE4H62RA800293",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/c528c3960837.html",
       "condition": "used"
     },
     {
@@ -484,6 +490,12 @@
       "condition": "used"
     },
     {
+      "name": "SQ7 4.0T quattro 8sp Tiptronic2020 Audi",
+      "vin": "WA1AWAF75LD008499",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/a060200ea289.html",
+      "condition": "used"
+    },
+    {
       "name": "SQ7 4.0 TFSI quattro2026 Audi",
       "vin": "WA1AWBF74TD012971",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/fb2c515999db.html",
@@ -764,6 +776,12 @@
       "condition": "used"
     },
     {
+      "name": "X1 xDrive28i2023 BMW",
+      "vin": "WBX73EF03P5X75337",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/f134a639a0e8.html",
+      "condition": "used"
+    },
+    {
       "name": "X1 M35i xDrive2024 BMW",
       "vin": "WBX13EF03R5021685",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/f62c4d045854.html",
@@ -879,6 +897,12 @@
       "name": "Escalade 4WD Sport2024 Cadillac",
       "vin": "1GYS4EKT6RR302719",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/7fabdaca7c46.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escalade 4WD Sport2025 Cadillac",
+      "vin": "1GYS9FRL2SR195106",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/cedf70d2fd97.html",
       "condition": "used"
     },
     {
@@ -1444,15 +1468,15 @@
       "condition": "used"
     },
     {
-      "name": "Civic Sedan LX CVT2020 Honda",
-      "vin": "2HGFC2F50LH002011",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/78a7228f851b.html",
+      "name": "Civic Sedan SE CVT2018 Honda",
+      "vin": "2HGFC2F64JH024423",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/0c50570dc1bb.html",
       "condition": "used"
     },
     {
-      "name": "Civic Sedan EX CVT2022 Honda",
-      "vin": "2HGFE2F39NH130291",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/e5ef7f5f9c1b.html",
+      "name": "Civic Sedan LX CVT2020 Honda",
+      "vin": "2HGFC2F50LH002011",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/78a7228f851b.html",
       "condition": "used"
     },
     {
@@ -1505,8 +1529,8 @@
     },
     {
       "name": "CR-V Hybrid EX-L AWD2025 Honda",
-      "vin": "2HKRS6H73SH201726",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/cad41dba1883.html",
+      "vin": "2HKRS6H70SH213364",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/9da936c02aa9.html",
       "condition": "used"
     },
     {
@@ -1549,12 +1573,6 @@
       "name": "CR-V LX 4WD2021 Honda",
       "vin": "2HKRW2H29MH230085",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/e186ebdfe60c.html",
-      "condition": "used"
-    },
-    {
-      "name": "CR-V LX 4WD2021 Honda",
-      "vin": "2HKRW2H21MH202328",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/8457cc333087.html",
       "condition": "used"
     },
     {
@@ -1616,12 +1634,6 @@
       "name": "HR-V LX 2WD2023 Honda",
       "vin": "3CZRZ1H34PM100959",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/b2db1a225f81.html",
-      "condition": "used"
-    },
-    {
-      "name": "HR-V LX 2WD2023 Honda",
-      "vin": "3CZRZ1H30PM100845",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/4dca11138f26.html",
       "condition": "used"
     },
     {
@@ -1717,6 +1729,12 @@
       "condition": "used"
     },
     {
+      "name": "Pilot V6 EXL NAVI 6AT AWD2017 Honda",
+      "vin": "5FNYF6H7XHB506888",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/609f368ab2e0.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot EX HS 6AT2019 Honda",
       "vin": "5FNYF6H30KB506449",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/3ead6c042e32.html",
@@ -1771,6 +1789,12 @@
       "condition": "used"
     },
     {
+      "name": "Elantra GT Sport DCT2018 Hyundai",
+      "vin": "KMHH35LEXJU035178",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/98c699be97d2.html",
+      "condition": "used"
+    },
+    {
       "name": "Elantra Hybrid Luxury2023 Hyundai",
       "vin": "KMHLN4AJ0PU036900",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/08a4c12036fd.html",
@@ -1813,15 +1837,15 @@
       "condition": "used"
     },
     {
-      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
-      "vin": "KMHM54AC1SA102791",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/56cb89907a0b.html",
+      "name": "IONIQ 5 Preferred AWD Long Range w/Ultimate Pkg2024 Hyundai",
+      "vin": "KM8KRDDF8RU281213",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/9726334bd856.html",
       "condition": "used"
     },
     {
-      "name": "Kona 2.0L AWD Preferred2019 Hyundai",
-      "vin": "KM8K2CAA9KU218747",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/ea63ba2cb4f9.html",
+      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
+      "vin": "KMHM54AC1SA102791",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/56cb89907a0b.html",
       "condition": "used"
     },
     {
@@ -1983,6 +2007,12 @@
       "condition": "used"
     },
     {
+      "name": "F-PACE 30t AWD 300 Sport2020 Jaguar",
+      "vin": "SADCN2GX1LA635955",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/fbed5c3035cd.html",
+      "condition": "used"
+    },
+    {
       "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
       "vin": "SADCZ2FE6SA752126",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/ec31de6239ff.html",
@@ -2115,6 +2145,12 @@
       "condition": "used"
     },
     {
+      "name": "Telluride SX Limited AWD2023 Kia",
+      "vin": "5XYP5DGC8PG384539",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/1cd45f0316a7.html",
+      "condition": "used"
+    },
+    {
       "name": "Temerario2026 Lamborghini",
       "vin": "ZHWCC1ZC6TLA02629",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/b294c2b0a2e6.html",
@@ -2223,12 +2259,6 @@
       "condition": "used"
     },
     {
-      "name": "Discovery HSE Luxury2017 Land Rover",
-      "vin": "SALRHBBV5HA016925",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/ffd46db01ef6.html",
-      "condition": "used"
-    },
-    {
       "name": "Discovery Diesel Td6 HSE2018 Land Rover",
       "vin": "SALRR2RKXJA057307",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/5139d5a61ff4.html",
@@ -2274,12 +2304,6 @@
       "name": "Range Rover Evoque 237hp HSE DYNAMIC2018 Land Rover",
       "vin": "SALVD2RX3JH299890",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/4b677a646667.html",
-      "condition": "used"
-    },
-    {
-      "name": "Range Rover Evoque P250 R-Dynamic SE2021 Land Rover",
-      "vin": "SALZL2FX9MH152888",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/c5b517539401.html",
       "condition": "used"
     },
     {
@@ -2336,6 +2360,12 @@
       "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic (2)2019 Land Rover",
       "vin": "SALWV2RE5KA875974",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/3f31e28c05bf.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport V8 Supercharged HSE Dynamic2020 Land Rover",
+      "vin": "SALWR2SE8LA890954",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/5eac31261247.html",
       "condition": "used"
     },
     {
@@ -2459,6 +2489,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2026 Land Rover",
+      "vin": "SAL1L9FUXTA624731",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/62bfea43fc74.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Velar P380 HSE R-Dynamic2019 Land Rover",
       "vin": "SALYM2EV3KA783005",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/347100332b3f.html",
@@ -2546,6 +2582,12 @@
       "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
       "vin": "SALGS2SE2MA415990",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/27fdee4ae67b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
+      "vin": "SALGS2SE9MA420135",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/6f66f87377f5.html",
       "condition": "used"
     },
     {
@@ -2763,12 +2805,6 @@
       "condition": "used"
     },
     {
-      "name": "Levante S2017 Maserati",
-      "vin": "ZN661YUL3HX245645",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/95ec7a1f3fd5.html",
-      "condition": "used"
-    },
-    {
       "name": "Quattroporte S Q4 GranLusso2017 Maserati",
       "vin": "ZAM56RRL7H1197479",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/de77ef34805a.html",
@@ -2822,6 +2858,12 @@
       "name": "CX-50 GT AWD2024 Mazda",
       "vin": "7MMVABDMXRN217020",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/bbe609b7256f.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-70 PHEV GS-L AWD2025 Mazda",
+      "vin": "JM3KJCHA4S1107495",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/7bc47cacad45.html",
       "condition": "used"
     },
     {
@@ -2967,6 +3009,12 @@
       "condition": "used"
     },
     {
+      "name": "C300 4MATIC Sedan2019 Mercedes-Benz",
+      "vin": "55SWF8EB6KU319780",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/ef7ea49ee6c5.html",
+      "condition": "used"
+    },
+    {
       "name": "C300 4MATIC Sedan2020 Mercedes-Benz",
       "vin": "55SWF8EB4LU326955",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/53357d26f7ea.html",
@@ -3006,12 +3054,6 @@
       "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KAF4HB7PR082708",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/ae06a81f91d0.html",
-      "condition": "used"
-    },
-    {
-      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
-      "vin": "W1KAF4HB6PR086622",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/c7f0cb46f1f8.html",
       "condition": "used"
     },
     {
@@ -3139,6 +3181,12 @@
       "condition": "used"
     },
     {
+      "name": "CLA35 AMG 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1K5J5BB5PN379062",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/80dc0fc574de.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE300 4MATIC Cabriolet2024 Mercedes-Benz",
       "vin": "W1KMK4HB0RF040166",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/277519864735.html",
@@ -3181,14 +3229,6 @@
       "condition": "used"
     },
     {
-      "name": "CLK63 AMG Coupe2007 Mercedes-Benz",
-      "vin": "WDB2093771F222301",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/d78658373e33.html",
-      "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "CLS450 4MATIC Coupe2019 Mercedes-Benz",
       "vin": "WDD2J5KB7KA011274",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/100094639519.html",
@@ -3209,6 +3249,12 @@
       "condition": "used"
     },
     {
+      "name": "E350 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KZF8EB8PB157648",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/d503efcf4bf5.html",
+      "condition": "used"
+    },
+    {
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB3SA148042",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/4a80dc897db6.html",
@@ -3218,12 +3264,6 @@
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB9SA130337",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/1c9d6f6d428f.html",
-      "condition": "used"
-    },
-    {
-      "name": "E400 4MATIC Coupe2018 Mercedes-Benz",
-      "vin": "WDD1J6GB2JF008682",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/5eefbecdb8c7.html",
       "condition": "used"
     },
     {
@@ -3347,6 +3387,12 @@
       "condition": "used"
     },
     {
+      "name": "EQE500 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG2CBXPF021283",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/53dc978f44c6.html",
+      "condition": "used"
+    },
+    {
       "name": "EQS AMG 4MATIC+ Sedan2023 Mercedes-Benz",
       "vin": "W1KCG5FB4PA040879",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/7ed79f8f7920.html",
@@ -3362,6 +3408,12 @@
       "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KCG4EB6PA038580",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/e9c9cd7c9a19.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG4EB2PA040598",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/f8de53844c98.html",
       "condition": "used"
     },
     {
@@ -3386,6 +3438,12 @@
       "name": "G580e SUV2025 Mercedes-Benz",
       "vin": "W1NWM0AB0SX013042",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/38c60d1f45b5.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2019 Mercedes-Benz",
+      "vin": "WDCYC7HJ8KX311583",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/96e9288ab1c8.html",
       "condition": "used"
     },
     {
@@ -3571,12 +3629,6 @@
       "condition": "used"
     },
     {
-      "name": "GLB250 4MATIC SUV2023 Mercedes-Benz",
-      "vin": "W1N4M4HB9PW311266",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/6a3fa2a88e82.html",
-      "condition": "used"
-    },
-    {
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB8SW418866",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/beaedd98c78b.html",
@@ -3592,12 +3644,6 @@
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB3SW401764",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/4372330c3c25.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLB35 AMG 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "W1N4M5BB8NW258216",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/7980e2258d35.html",
       "condition": "used"
     },
     {
@@ -3628,12 +3674,6 @@
       "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
       "vin": "W1N0G8EB9MV282113",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/fba1ae6258bb.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
-      "vin": "W1N0G8EB7MV319787",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/3ab089a3aba8.html",
       "condition": "used"
     },
     {
@@ -3757,13 +3797,13 @@
       "condition": "used"
     },
     {
-      "name": "GLC300 4MATIC SUV2023 Mercedes-Benz",
+      "name": "GLC3002023 Mercedes-Benz",
       "vin": "W1NKM4HB7PF040179",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/22e90169d072.html",
       "condition": "used"
     },
     {
-      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "name": "GLC3002023 Mercedes-Benz",
       "vin": "W1N0J8EB6PG151568",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/aabe8dd92293.html",
       "condition": "used"
@@ -3802,6 +3842,12 @@
       "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
       "vin": "W1N0J8EB7PG153331",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/43a9ad712c4b.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1N0J8EB8PG152351",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/c44244d29194.html",
       "condition": "used"
     },
     {
@@ -3901,6 +3947,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC43 AMG 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G6EB2NV364741",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/7738ea36cf39.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE 3502021 Mercedes-Benz",
       "vin": "4JGFB4KB1MA298323",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/2309a77ba3b1.html",
@@ -3934,12 +3986,6 @@
       "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB4KB6NA602439",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/efb7109c7457.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "4JGFB4KB0NA700110",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/4dc960872c37.html",
       "condition": "used"
     },
     {
@@ -3994,6 +4040,12 @@
       "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB5KB1NA774917",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/a8b2535fc07e.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFB5KB0NA709136",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/28753ea09840.html",
       "condition": "used"
     },
     {
@@ -4450,12 +4502,6 @@
     },
     {
       "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
-      "vin": "1N6ED1EK7PN612832",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/d53b62fa627b.html",
-      "condition": "used"
-    },
-    {
-      "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
       "vin": "1N6ED1EK3PN601925",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/f3388dc9037e.html",
       "condition": "used"
@@ -4600,14 +4646,6 @@
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/93a3bfeea638.html",
       "condition": "used",
       "price": 7999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Rogue S AWD CVT2013 Nissan",
-      "vin": "JN8AS5MV7DW147599",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/a88cbe1dd06b.html",
-      "condition": "used",
-      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -5054,6 +5092,12 @@
     },
     {
       "name": "Crosstrek Onyx CVT2024 Subaru",
+      "vin": "JF2GUHFC0RH386731",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/0fc9aadcc06f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Onyx CVT2024 Subaru",
       "vin": "JF2GUHFC2RH286338",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/9df5b1ac7d35.html",
       "condition": "used"
@@ -5441,9 +5485,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Outback 3.6R Limited w/ Technology at2016 Subaru",
-      "vin": "4S4BSFNC7G3212228",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/393d74a75aed.html",
+      "name": "Outback 3.6R Limited at2019 Subaru",
+      "vin": "4S4BSFNC2K3218365",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/a1804daee558.html",
       "condition": "used"
     },
     {
@@ -5740,6 +5784,12 @@
       "name": "Land Cruiser 19582025 Toyota",
       "vin": "JTEABFAJ4SK025544",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/7929b02663b2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Land Cruiser 19582025 Toyota",
+      "vin": "JTEABFAJ4SK019095",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/e8d46b39507a.html",
       "condition": "used"
     },
     {

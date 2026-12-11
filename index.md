@@ -1,6 +1,6 @@
 # Mercedes Benz Langley
 
- dealership in Langley. AI-readable inventory mirror, about 2852 vehicles.
+ dealership in Langley. AI-readable inventory mirror, about 2861 vehicles.
 
 - Official website: https://www.mercedes-benz-langley.ca/
 - Used vehicles: https://willyml1979-dotcom.github.io/mercedes-benz-langley-mirror/used/
